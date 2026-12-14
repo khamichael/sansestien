@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="da"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#183c32"><title>Sansestien · Jonstrupvang</title><style>
+*{box-sizing:border-box} :root{font:16px/1.5 "DM Sans",system-ui,sans-serif;color:#233c32;background:#f8f9f5;--green:#204c3e;--muted:#607067;--line:#dce1d8}body{margin:0}button,input,select{font:inherit}button,a,input,select{touch-action:manipulation}button,a{color:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #ae752b;outline-offset:3px}button:disabled{opacity:.5;cursor:default}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.13;letter-spacing:-.035em}h2{font-size:25px}p,small{color:var(--muted)}.ico{width:21px;height:21px;flex:none;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.shell{min-height:100vh;display:grid;grid-template-columns:230px 1fr}.side{background:#193e33;color:#f5f8ee;position:sticky;top:0;height:100dvh;display:flex;flex-direction:column;padding:36px 17px 22px}.brand{display:flex;align-items:center;gap:12px;padding:0 10px}.brandmark{width:42px;height:46px;color:#c9dcab}.brand strong{font-size:24px;letter-spacing:-1px}.brand small{display:block;color:#c4cfc4;font-size:12px;letter-spacing:.04em}.side nav{margin-top:57px;display:grid;gap:7px}.side a{display:flex;align-items:center;gap:13px;font-size:15px;text-decoration:none;padding:13px 15px;border-radius:9px;color:#e0e9de}.side a.active{background:#dceacb;color:#213e30;font-weight:650}.side a:hover:not(.active){background:#285043}.profile{margin-top:auto;border-top:1px solid #426054;padding:23px 4px 0;display:flex;align-items:center;gap:11px;font-size:14px}.profile small{color:#c3d1c6;display:block;font-size:12px}.avatar{border-radius:50%;background:#345b4b;width:39px;height:39px;display:grid;place-items:center}.workspace{min-width:0}.topbar{height:73px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 clamp(20px,3.8vw,64px);font-size:14px}.topbar span,.rowtitle{display:flex;align-items:center;gap:10px}.topbar span:last-child{color:#58685e}.topbar .ico{width:17px}.main{max-width:1390px;margin:auto;padding:30px clamp(20px,3.8vw,64px) 50px}.hero{position:relative;isolation:isolate;overflow:hidden;border:1px solid #d6e0ce;border-radius:18px;background:#e8eedf;min-height:230px;display:flex;align-items:center;padding:30px 34px}.hero:after{content:"";position:absolute;inset:0 0 0 37%;background:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgMjgwIiBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJ4TWF4WU1heCBzbGljZSI+PGRlZnM+CjxnIGlkPSJmaXIiPjxwYXRoIGZpbGw9IiMzNTViNDYiIGQ9Ik0wIDBsLTEyIDI1IDYtMi0xMiAyMiA5LTMtMTUgMjQgMjQtNyAyMyA3LTE0LTI0IDggMy0xMi0yMiA2IDJ6Ii8+PHBhdGggZD0iTTAgOHY2MiIgc3Ryb2tlPSIjMjg0OTNhIiBzdHJva2Utd2lkdGg9IjIiLz48L2c+CjxnIGlkPSJncmFzcyIgc3Ryb2tlPSIjNDI2MjRiIiBzdHJva2Utd2lkdGg9IjIuMyIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48cGF0aCBkPSJNMCAwcTEtMTItNi0xOE0wIDBxNC0xOCAxMC0yME0xIDBxNi04IDEyLTkiLz48L2c+CjxnIGlkPSJkYWlzeSI+PGcgZmlsbD0iI2ZmZjVjZSI+PGVsbGlwc2UgY3k9Ii00IiByeT0iNC4zIiByeD0iMi42Ii8+PGVsbGlwc2UgY3k9Ii00IiByeT0iNC4zIiByeD0iMi42IiB0cmFuc2Zvcm09InJvdGF0ZSg3MikiLz48ZWxsaXBzZSBjeT0iLTQiIHJ5PSI0LjMiIHJ4PSIyLjYiIHRyYW5zZm9ybT0icm90YXRlKDE0NCkiLz48ZWxsaXBzZSBjeT0iLTQiIHJ5PSI0LjMiIHJ4PSIyLjYiIHRyYW5zZm9ybT0icm90YXRlKDIxNikiLz48ZWxsaXBzZSBjeT0iLTQiIHJ5PSI0LjMiIHJ4PSIyLjYiIHRyYW5zZm9ybT0icm90YXRlKDI4OCkiLz48L2c+PGNpcmNsZSByPSIyLjYiIGZpbGw9IiNkN2E2NDYiLz48L2c+CjwvZGVmcz4KPGNpcmNsZSBjeD0iNDY2IiBjeT0iNzIiIHI9IjMyIiBmaWxsPSIjZjNjZjgzIi8+PHBhdGggZD0iTTM1MiA4MHExMC02IDE1IDEgNC03IDEzLTZtLTUwIDEzcTYtMyAxMCAyIDQtNCA5LTMiIHN0cm9rZT0iIzc4OGM3MiIgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIyIi8+CjxwYXRoIGZpbGw9IiNjMWQwYWUiIGQ9Ik0xNDAgMjA1UTI0NSAxMjUgMzAyIDE1MVQ0NjUgMTMzUTU1NyAxMDUgNjQwIDcwVjI4MEgxMDBaIi8+PHBhdGggZmlsbD0iIzk5YjM5OCIgZD0iTTIxOCAyMTZRMzQ1IDE2MyA0MjcgMTY5VDY0MCAxMTBWMjgwSDE5MFoiLz4KPGcgb3BhY2l0eT0iLjgiPjx1c2UgaHJlZj0iI2ZpciIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTUwIDkxKSBzY2FsZSguNykiLz48dXNlIGhyZWY9IiNmaXIiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDU3NSA4Mikgc2NhbGUoLjg2KSIvPjx1c2UgaHJlZj0iI2ZpciIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNjEwIDY1KSBzY2FsZSgxLjA1KSIvPjx1c2UgaHJlZj0iI2ZpciIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNjM1IDc2KSBzY2FsZSguODgpIi8+PC9nPgo8cGF0aCBmaWxsPSIjN2ZhMzg0IiBkPSJNMTMyIDI0MlEyNDkgMTg0IDMzOCAxODVUNTExIDE2NFE1OTIgMTQ2IDY0MCAxNTNWMjgwSDEyMFoiLz4KPHBhdGggZmlsbD0iI2E5YmI4MiIgZD0iTTAgMjc4UTExOSAyMTAgMjE0IDIyM1QzOTcgMjA3UTQ4MSAxNjYgNTQ2IDE4MFQ2NDAgMTc4VjI4MEgwWiIvPgo8cGF0aCBmaWxsPSIjZWVlMWI2IiBkPSJNNTEzIDE3M1E0MDUgMTkwIDQyNCAxOTlUNDA0IDIxOFEzNjggMjI5IDMwNCAyMzFUMTk1IDI4MEgzNDlRMzM4IDI1NyAzODYgMjQ1VDQ1MSAyMTFRNDQ5IDIwMSA0NDMgMTk4VDUxMyAxNzNaIi8+CjxwYXRoIGZpbGw9IiM2NTg5NjIiIGQ9Ik0zNDkgMjgwUTQzNyAyNTEgNDg2IDI0N1Q2NDAgMTk0VjI4MFoiLz48cGF0aCBmaWxsPSIjNDk2ZDUzIiBkPSJNMCAyODBRNjAgMjUxIDEyMyAyNjBUMjQ1IDI4MFoiLz4KPGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNDU2YjUyIiBzdHJva2Utd2lkdGg9IjMiPjxwYXRoIGQ9Ik01NjUgMjY0cS00LTMxLTEzLTUybTEyIDQzcTEyLTIyIDIzLTI1bS0zIDM0cS0zLTIwIDEtMjdtLTI2IDI2cS04LTE1LTE2LTE5Ii8+PC9nPjx1c2UgaHJlZj0iI2RhaXN5IiB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1NTIgMjExKSIvPjx1c2UgaHJlZj0iI2RhaXN5IiB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1ODggMjI5KSBzY2FsZSguODIpIi8+PHVzZSBocmVmPSIjZGFpc3kiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDU4NSAyMzcpIHNjYWxlKC42NSkiLz48dXNlIGhyZWY9IiNncmFzcyIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTMxIDI2MikiLz48dXNlIGhyZWY9IiNncmFzcyIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNjE2IDI0NSkgc2NhbGUoMS40KSIvPjx1c2UgaHJlZj0iI2dyYXNzIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNTcgMjY0KSBzY2FsZSguNykiLz48dXNlIGhyZWY9IiNncmFzcyIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzk1IDIzNikgc2NhbGUoLjQ1KSIvPjxnIHN0cm9rZT0iI2Q2Y2Q5OSIgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIyIj48cGF0aCBkPSJtMjkxIDI3MCAxNi00bS05LTMgMTItM204NS0yOSAxMi0zbTI4LTIwIDgtMiIvPjwvZz48L3N2Zz4K) right bottom/100% auto no-repeat;z-index:-1}.hero h1{font-size:clamp(34px,3.55vw,59px);max-width:13em;line-height:1.07}.hero p{margin-top:14px;max-width:32ch;color:#485f4d;font-size:15px}.hero section{width:63%}.block{margin-top:31px}.sectionhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;gap:14px}.sectionhead p{font-size:14px;margin-top:5px}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.card{background:white;text-align:left;border:1px solid var(--line);border-radius:14px;padding:19px;position:relative;transition:border-color .15s,transform .15s}.card:hover,.card.on{border-color:#61896d;background:#fcfff9;transform:translateY(-2px)}.badge{width:48px;height:48px;border-radius:15px;display:inline-grid;place-items:center}.badge .ico{width:29px;height:29px}.c0{background:#dfebd8;color:#496d46}.c1{background:#f8edc9;color:#977520}.c2{background:#e8e4f4;color:#746391}.c3{background:#dfebee;color:#4f7882}.card strong{display:block;font-size:18px;margin:17px 0 3px}.card small{font-size:14px}.card>.arr{position:absolute;bottom:19px;right:15px;color:#718174}.arr .ico{width:17px}.box{border:1px solid var(--line);border-radius:14px;background:white;overflow:hidden}.entry{display:flex;align-items:center;gap:14px;padding:14px 19px;border-bottom:1px solid #e6e9e2}.entry:last-child{border:0}.entry .badge{height:39px;width:39px;border-radius:12px}.entry .badge .ico{width:23px}.entry strong{font-size:15px}.entry small{font-size:13px;display:block}.entry time{margin-left:auto;color:var(--muted);font-size:13px}.link,.soft,.primary,.plain{border:0;font-weight:600;display:inline-flex;align-items:center;justify-content:center;gap:8px}.link,.plain{background:transparent;color:var(--green);font-size:14px;padding:9px}.link .ico{width:15px}.primary,.soft{padding:11px 17px;border-radius:9px;background:var(--green);color:white}.soft{background:#e6ecdf;color:#2c4b38}.panel{padding:20px;margin-top:16px}.actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:16px}.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:10px}.person{background:white;border:1px solid var(--line);border-radius:9px;padding:12px;text-align:left}.person[aria-pressed=true]{background:#e1ecd7;border-color:#487756;font-weight:bold}.person span{display:inline-grid;place-items:center;background:#e9eee4;width:29px;height:29px;border-radius:50%;margin-right:7px;font-size:13px}.thumb{width:85px;height:65px;object-fit:cover;border-radius:8px}.pagehead{margin:12px 0 24px}.pagehead h1{font-size:40px}.pagehead p{margin-top:8px}input,select{border:1px solid #b6c3b9;background:#fff;border-radius:8px;padding:9px;max-width:100%;color:inherit}label{display:grid;gap:4px}dialog{border:1px solid var(--line);border-radius:16px;width:min(540px,94vw);max-height:85dvh;color:inherit;padding:24px}dialog::backdrop{background:#142c2488}dialog form{display:grid;gap:12px}.right{margin-left:auto}#notice:not(:empty){position:fixed;bottom:20px;left:50%;transform:translateX(-50%);border-radius:12px;background:#203e33;color:white;padding:13px 20px;z-index:5;box-shadow:0 3px 20px #0002}#notice button{margin-left:10px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.stats div{padding:18px}.stats b{font-size:36px;display:block}.display{height:100dvh;overflow:hidden;background:#e7efdf url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgMjgwIiBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJ4TWF4WU1heCBzbGljZSI+PGRlZnM+CjxnIGlkPSJmaXIiPjxwYXRoIGZpbGw9IiMzNTViNDYiIGQ9Ik0wIDBsLTEyIDI1IDYtMi0xMiAyMiA5LTMtMTUgMjQgMjQtNyAyMyA3LTE0LTI0IDggMy0xMi0yMiA2IDJ6Ii8+PHBhdGggZD0iTTAgOHY2MiIgc3Ryb2tlPSIjMjg0OTNhIiBzdHJva2Utd2lkdGg9IjIiLz48L2c+CjxnIGlkPSJncmFzcyIgc3Ryb2tlPSIjNDI2MjRiIiBzdHJva2Utd2lkdGg9IjIuMyIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48cGF0aCBkPSJNMCAwcTEtMTItNi0xOE0wIDBxNC0xOCAxMC0yME0xIDBxNi04IDEyLTkiLz48L2c+CjxnIGlkPSJkYWlzeSI+PGcgZmlsbD0iI2ZmZjVjZSI+PGVsbGlwc2UgY3k9Ii00IiByeT0iNC4zIiByeD0iMi42Ii8+PGVsbGlwc2UgY3k9Ii00IiByeT0iNC4zIiByeD0iMi42IiB0cmFuc2Zvcm09InJvdGF0ZSg3MikiLz48ZWxsaXBzZSBjeT0iLTQiIHJ5PSI0LjMiIHJ4PSIyLjYiIHRyYW5zZm9ybT0icm90YXRlKDE0NCkiLz48ZWxsaXBzZSBjeT0iLTQiIHJ5PSI0LjMiIHJ4PSIyLjYiIHRyYW5zZm9ybT0icm90YXRlKDIxNikiLz48ZWxsaXBzZSBjeT0iLTQiIHJ5PSI0LjMiIHJ4PSIyLjYiIHRyYW5zZm9ybT0icm90YXRlKDI4OCkiLz48L2c+PGNpcmNsZSByPSIyLjYiIGZpbGw9IiNkN2E2NDYiLz48L2c+CjwvZGVmcz4KPGNpcmNsZSBjeD0iNDY2IiBjeT0iNzIiIHI9IjMyIiBmaWxsPSIjZjNjZjgzIi8+PHBhdGggZD0iTTM1MiA4MHExMC02IDE1IDEgNC03IDEzLTZtLTUwIDEzcTYtMyAxMCAyIDQtNCA5LTMiIHN0cm9rZT0iIzc4OGM3MiIgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIyIi8+CjxwYXRoIGZpbGw9IiNjMWQwYWUiIGQ9Ik0xNDAgMjA1UTI0NSAxMjUgMzAyIDE1MVQ0NjUgMTMzUTU1NyAxMDUgNjQwIDcwVjI4MEgxMDBaIi8+PHBhdGggZmlsbD0iIzk5YjM5OCIgZD0iTTIxOCAyMTZRMzQ1IDE2MyA0MjcgMTY5VDY0MCAxMTBWMjgwSDE5MFoiLz4KPGcgb3BhY2l0eT0iLjgiPjx1c2UgaHJlZj0iI2ZpciIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTUwIDkxKSBzY2FsZSguNykiLz48dXNlIGhyZWY9IiNmaXIiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDU3NSA4Mikgc2NhbGUoLjg2KSIvPjx1c2UgaHJlZj0iI2ZpciIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNjEwIDY1KSBzY2FsZSgxLjA1KSIvPjx1c2UgaHJlZj0iI2ZpciIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNjM1IDc2KSBzY2FsZSguODgpIi8+PC9nPgo8cGF0aCBmaWxsPSIjN2ZhMzg0IiBkPSJNMTMyIDI0MlEyNDkgMTg0IDMzOCAxODVUNTExIDE2NFE1OTIgMTQ2IDY0MCAxNTNWMjgwSDEyMFoiLz4KPHBhdGggZmlsbD0iI2E5YmI4MiIgZD0iTTAgMjc4UTExOSAyMTAgMjE0IDIyM1QzOTcgMjA3UTQ4MSAxNjYgNTQ2IDE4MFQ2NDAgMTc4VjI4MEgwWiIvPgo8cGF0aCBmaWxsPSIjZWVlMWI2IiBkPSJNNTEzIDE3M1E0MDUgMTkwIDQyNCAxOTlUNDA0IDIxOFEzNjggMjI5IDMwNCAyMzFUMTk1IDI4MEgzNDlRMzM4IDI1NyAzODYgMjQ1VDQ1MSAyMTFRNDQ5IDIwMSA0NDMgMTk4VDUxMyAxNzNaIi8+CjxwYXRoIGZpbGw9IiM2NTg5NjIiIGQ9Ik0zNDkgMjgwUTQzNyAyNTEgNDg2IDI0N1Q2NDAgMTk0VjI4MFoiLz48cGF0aCBmaWxsPSIjNDk2ZDUzIiBkPSJNMCAyODBRNjAgMjUxIDEyMyAyNjBUMjQ1IDI4MFoiLz4KPGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNDU2YjUyIiBzdHJva2Utd2lkdGg9IjMiPjxwYXRoIGQ9Ik01NjUgMjY0cS00LTMxLTEzLTUybTEyIDQzcTEyLTIyIDIzLTI1bS0zIDM0cS0zLTIwIDEtMjdtLTI2IDI2cS04LTE1LTE2LTE5Ii8+PC9nPjx1c2UgaHJlZj0iI2RhaXN5IiB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1NTIgMjExKSIvPjx1c2UgaHJlZj0iI2RhaXN5IiB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1ODggMjI5KSBzY2FsZSguODIpIi8+PHVzZSBocmVmPSIjZGFpc3kiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDU4NSAyMzcpIHNjYWxlKC42NSkiLz48dXNlIGhyZWY9IiNncmFzcyIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTMxIDI2MikiLz48dXNlIGhyZWY9IiNncmFzcyIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNjE2IDI0NSkgc2NhbGUoMS40KSIvPjx1c2UgaHJlZj0iI2dyYXNzIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNTcgMjY0KSBzY2FsZSguNykiLz48dXNlIGhyZWY9IiNncmFzcyIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzk1IDIzNikgc2NhbGUoLjQ1KSIvPjxnIHN0cm9rZT0iI2Q2Y2Q5OSIgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIyIj48cGF0aCBkPSJtMjkxIDI3MCAxNi00bS05LTMgMTItM204NS0yOSAxMi0zbTI4LTIwIDgtMiIvPjwvZz48L3N2Zz4K) right bottom/65% auto no-repeat;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2vh;text-align:center;padding:2vh}.display h1{font-size:7vh}.display h2{font-size:4vh}.display .podium{display:flex;align-items:flex-end;justify-content:center;gap:2vw;height:37vh}.podium article{background:#fffafaeb;border-radius:18px 18px 0 0;width:22vw;padding:2vh;height:75%;font-size:2.6vh;display:flex;align-items:center;justify-content:center;flex-direction:column}.podium b{font-size:6vh}.displayphoto{max-height:14vh;max-width:25vw;border-radius:10px}.empty{padding:20px}button:hover:not(:disabled){filter:brightness(.97)}.full{width:100%}.sectionhead .ico{flex-shrink:0} details{margin-top:18px}summary{cursor:pointer;font-weight:600}
+@media(min-width:1500px){.hero{min-height:280px}.card{padding:24px}}
+@media(max-width:1050px){.shell{grid-template-columns:190px 1fr}.side{padding-inline:10px}.main{padding-inline:22px}.card{padding:15px}.cards{gap:9px}.hero{padding:24px}.topbar{padding:0 22px}}
+@media(max-width:760px){.shell{display:block}.side{height:auto;position:static;padding:13px 16px}.brand{padding:0}.brandmark{width:31px;height:34px}.brand strong{font-size:20px}.brand small,.profile{display:none}.side nav{margin:12px 0 0;display:flex;gap:4px}.side a{flex:1;justify-content:center;gap:5px;padding:9px 3px;font-size:12px}.side a .ico{width:15px}.topbar{height:49px}.main{padding:17px 16px 35px}.hero{min-height:186px}.hero section{width:75%}.hero h1{font-size:34px}.hero:after{left:36%;background-size:auto 78%}.hero p{max-width:24ch;font-size:14px}.cards{grid-template-columns:repeat(2,1fr)}.card strong{margin-top:10px}.block{margin-top:24px}.sectionhead h2{font-size:22px}.stats{grid-template-columns:1fr}.side .brand small{display:inline;margin-left:10px}.topbar{font-size:12px}.entry{padding:12px;gap:9px}}
+@media(max-width:440px){.side a{flex-direction:column}.hero{padding:18px}.hero h1{font-size:30px}.hero:after{left:48%;background-size:auto 63%}.hero p{max-width:21ch}.actiondate{width:100%}.entry time{font-size:11px}}
+
+@media(max-width:760px){.hero:after{mask-image:linear-gradient(to right,transparent,#000 24%)}}
+.hall{height:100vh;height:100dvh;padding:4vh 4vw;display:grid;grid-template-rows:auto minmax(0,1fr);gap:3vh;background:#203e34;color:#f6f5e9;overflow:hidden}
+.hall header p{color:#d0dfc8;font-size:clamp(14px,2.4vh,30px);margin-bottom:.55vh}.hall h1{font-size:clamp(28px,6.6vh,88px)}
+.trip-pictures,.competition-body{min-height:0;min-width:0;display:grid;gap:2vw}.gallery .trip-pictures{grid-template-columns:repeat(2,minmax(0,1fr))}
+.trip-frame{margin:0;min-height:0;min-width:0;display:grid;grid-template-rows:minmax(0,1fr);border-radius:16px;overflow:hidden}
+.trip-art{min-height:0;background:#314c42}.trip-art svg,.trip-art img{display:block;width:100%;height:100%}.trip-art img{object-fit:contain}
+.competition-body{grid-template-columns:1.45fr 1fr}.ranking{min-height:0;display:flex;flex-direction:column;justify-content:center;text-align:center;gap:3vh}.ranking h2{font-size:clamp(18px,4vh,55px)}.ranking .podium{display:flex;align-items:flex-end;justify-content:center;gap:.8vw;height:52%;color:#214034}.ranking .podium article{width:32%;min-width:0;padding:1vh .3vw;background:#e4ecdb;font-size:clamp(13px,2.8vh,36px)}.ranking .podium article:nth-child(2){background:#f7e4a8}.ranking .podium small{font-size:.8em}
+.drift{animation:drift 6s ease-in-out infinite alternate}.flutter{transform-box:fill-box;transform-origin:center;animation:flutter 3s ease-in-out infinite alternate}.sway{transform-box:fill-box;transform-origin:bottom;animation:sway 5s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translateX(9px)}}@keyframes flutter{to{transform:translateY(-5px) scaleX(.85)}}@keyframes sway{to{transform:rotate(3deg)}}
+@media(prefers-reduced-motion:reduce){.drift,.flutter,.sway{animation:none}}
+@media(max-aspect-ratio:1/1){.gallery .trip-pictures,.competition-body{grid-template-columns:1fr;grid-template-rows:repeat(2,minmax(0,1fr))}.ranking .podium{height:75%}.hall{padding:2vh 4vw;gap:2vh}.hall h1{font-size:clamp(26px,5vh,52px)}}
+@media(max-width:580px){.side nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.side a{flex-direction:row}}
+.photo-pose{transform-box:fill-box;transform-origin:50% 100%;animation:portraitPose 5s ease-in-out infinite alternate}.photo-pose.waving{animation-delay:-2.3s}.photo-wave{transform-box:fill-box;transform-origin:8% 93%;animation:portraitWave 2.8s ease-in-out infinite}
+@keyframes portraitPose{to{transform:rotate(1.7deg) translateY(-2px)}}@keyframes portraitWave{0%,55%,100%{transform:rotate(0)}20%{transform:rotate(-9deg)}38%{transform:rotate(4deg)}}
+@media(prefers-reduced-motion:reduce){.photo-wave,.photo-pose{animation:none}}
+.group-preview{display:block;width:100%;max-height:53vh;object-fit:contain;background:#243b31;border-radius:10px}.queue{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}.queue-item{padding:0 0 16px;text-align:left}.queue-item img{width:100%;height:160px;object-fit:contain;background:#263f35}.queue-item strong,.queue-item small,.queue-item span{display:block;margin:8px 14px 0}.review-layout:has(.review-photo){display:grid;grid-template-columns:minmax(210px,1fr) minmax(0,1.7fr);gap:20px}.review-photo{align-self:start;position:sticky;top:10px;margin:0}.review-layout .block{margin-top:0}.review-layout:has(.review-photo) .cards{grid-template-columns:repeat(2,minmax(0,1fr))}.publish{border:1px solid var(--line);border-radius:8px;margin:18px 0 0}.publish legend{font-weight:bold}.publish label{display:flex;align-items:center;padding:7px}.date-field{margin-top:16px;width:fit-content}@media(max-width:850px){.review-layout:has(.review-photo){display:block}.review-photo{position:static;margin-bottom:16px}.review-photo img{max-height:32vh}} .sensor-tools{display:flex;align-items:end;gap:12px;flex-wrap:wrap;margin:22px 0}.sensor-tools label{font-size:14px}.review-photo .soft{margin-top:14px}.queue-item:focus-visible{outline-offset:1px}
+.competition{grid-template-rows:auto minmax(0,1fr) auto}.competition>h2{text-align:center;font-size:clamp(20px,4vh,58px)}.photo-podium{display:flex;align-items:end;justify-content:center;gap:1.4vw;min-height:0}.podium-place{display:grid;grid-template-rows:minmax(0,1fr) auto;min-width:0;flex:1;max-width:40%;height:78%;border-radius:16px;background:#d5e5db;color:#203e34;padding:clamp(5px,1vw,20px)}.podium-place[data-rank="2"]{height:88%;background:#e2ead7}.podium-place[data-rank="1"]{height:100%;background:#f6e4aa}.place-info{display:flex;align-items:center;justify-content:center;flex-direction:column;min-height:0;line-height:1.1;gap:.65vh}.place-info b{font-size:clamp(22px,6.6vh,96px)}.place-info strong{font-size:clamp(16px,3.8vh,54px);text-align:center;overflow-wrap:anywhere}.place-info span:not(.badge){font-size:clamp(13px,2.5vh,40px)}.place-pictures{display:grid;grid-auto-columns:minmax(0,1fr);grid-auto-flow:column;gap:.45vw;height:clamp(42px,16vh,200px);margin-top:1vh}.place-pictures>*{width:100%;height:100%;border-radius:8px;overflow:hidden}.place-pictures img{object-fit:contain;background:#314c42}
+@media(max-aspect-ratio:1/1){.photo-podium{display:grid;grid-auto-rows:minmax(0,1fr);align-items:stretch;gap:1vh}.podium-place,.podium-place[data-rank]{width:100%;max-width:none;height:100%;grid-template-columns:37% minmax(0,1fr);grid-template-rows:1fr;align-items:center}.podium-place[data-rank="1"]{order:-1}.place-info .badge{display:none}.place-info b{font-size:3.8vh}.place-info strong{font-size:clamp(13px,2.2vh,28px)}.place-pictures{margin:0;height:75%}.photo-podium{justify-content:stretch}.competition>h2{font-size:3vh}}
+@media(max-height:500px) and (orientation:landscape){.place-info .badge{display:none}}
+.hall-back{float:right;min-height:44px;margin-left:12px}
+</style></head><body><div id="app"><main class="main"><section class="hero"><section><h1>Sansestien</h1><p id="startup-message" role="status">Registreringen skal bruge JavaScript. Åbn index.html direkte i Chrome med JavaScript tilladt.</p></section></section></main></div><div id="notice" role="status"></div><dialog id="dialog"></dialog><script>
+window.addEventListener('error',function(event){
+  const message=document.getElementById('startup-message');
+  if(message)message.textContent='Sansestien kunne ikke starte. Fejl: '+(event.message||'Ukendt opstartsfejl');
+});
+</script><script>
+(function(){
+'use strict';
+const paths={
+ leaf:'M4 20c-1-8 1-14 16-16 0 11-5 17-13 14m-3 3L15 10',
+ sun:'M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2 M17 12a5 5 0 1 1-10 0 5 5 0 0 1 10 0',
+ flower:'M12 9c-7-12-13 0-5 3-10 5 0 14 5 3 4 11 15 3 5-3 9-4 0-15-5-3z M14 12a2 2 0 1 1-4 0 2 2 0 0 1 4 0',
+ wave:'M2 7q3-4 7 0t7 0q3-3 6-1M2 12q3-4 7 0t7 0q3-3 6-1M2 17q3-4 7 0t7 0q3-3 6-1',
+ register:'M7 5H5v16h14V5h-3 M9 3h6v4H9z M8 14l3 3 5-6',display:'M2 4h20v13H2zM12 17v4m-5 0h10',
+ display2:'M2 4h20v16H2zM3 16l5-6 5 5 3-3 5 6M16 8h.1',evaluation:'M4 3v17h17M8 16v-4m5 4V7m5 9v-6',admin:'M3 6h6m4 0h8M3 12h10m4 0h4M3 18h3m4 0h11 M9 3v6m4 0v6M6 15v6',
+ date:'M4 5h16v16H4zM4 10h16M8 3v4m8-4v4',arrow:'M4 12h15m-6-6 6 6-6 6',chev:'m9 5 7 7-7 7',
+ user:'M16 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M4 21q0-7 8-7t8 7',clock:'M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0M12 6v6l4 2',
+ camera:'M3 7h4l2-3h6l2 3h4v13H3z M16 13a4 4 0 1 1-8 0 4 4 0 0 1 8 0',tree:'M12 22V10m0 7Q3 16 3 7q9 0 9 10zm0-4Q12 4 21 3q0 9-9 10z'
+};
+const icon=k=>'<svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="'+paths[k]+'"/></svg>';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const names={register:'Registrering',display:'Infoskærm 1',display2:'Infoskærm 2',evaluation:'Evaluering',admin:'Administration',login:'Demoadgang'};
+const zone='Europe/Copenhagen',key='sansestien-demo-v2',today=()=>day(new Date());
+function day(d){return new Intl.DateTimeFormat('sv-SE',{timeZone:zone}).format(new Date(d))}
+function fmt(d,options){return new Intl.DateTimeFormat('da-DK',{timeZone:zone,...options}).format(new Date(d))}
+const monthName=m=>fmt(m+'-15T12:00Z',{month:'long',year:'numeric'});
+const nowMonth=()=>today().slice(0,7);
+const guid=()=>Array.from(crypto.getRandomValues(new Uint8Array(16)),b=>b.toString(16).padStart(2,'0')).join('');
+function seed(){
+ const groups=['Anna Bo Clara Erik Frida Hans','Alma Carl Eva Finn Grete','Anne Bent Ellen Ib Lise Ole','Asta Emil Ester Kaj Liv','Ida Jens Hugo Inge Karl Sara','Vera Maja Niels Ulla Agnes','Anders Bodil Dagmar Frede Inger Tage'].map((list,i)=>({id:guid(),name:'Bogruppe '+(i+1),style:i,people:list.split(' ').map(name=>({id:guid(),name,active:true})),active:true}));
+ const visits=[2,5,21,28,47,51,60].map((hours,i)=>({id:guid(),at:new Date(Date.now()-hours*3600000).toISOString(),members:groups[i].people.slice(0,[3,2,4,1,2,1,2][i]).map(p=>({p:p.id,g:groups[i].id})),photo:'',approved:false}));
+ return {groups,visits,sizes:{},audit:[],pending:[]};
+}
+let storage;
+try {storage=window.localStorage;storage.setItem(key+'-check','1');storage.removeItem(key+'-check')}catch{storage=null}
+let db;
+try {
+  const saved=storage && storage.getItem(key);
+  db=saved===null?seed():JSON.parse(saved);
+  if(!db || !Array.isArray(db.groups) || !Array.isArray(db.visits) || !db.sizes || !Array.isArray(db.audit))throw new Error('Ugyldige demodata');
+}catch{
+  storage=null;
+  db=seed();
+}
+db.pending??=[];
+function snapshot(m){db.sizes[m]??=Object.fromEntries(db.groups.filter(g=>g.active).map(g=>[g.id,g.people.filter(p=>p.active).length]));}
+function save(){if(!storage)return true;try{storage.setItem(key,JSON.stringify(db));return true}catch{db=JSON.parse(storage.getItem(key))||seed();notice('Lageret er fyldt. Fjern et billede, og prøv igen.');return false}}
+
+const active=()=>db.groups.filter(g=>g.active),residents=g=>g.people.filter(p=>p.active),group=id=>db.groups.find(g=>g.id===id);
+const symbols=['leaf','sun','flower','wave'];
+const badge=g=>'<span class="badge c'+g.style%4+'">'+icon(symbols[g.style%4])+'</span>';
+function readRoute(){const r=location.hash.slice(1);return Object.prototype.hasOwnProperty.call(names,r)?r:'register'}
+let route=readRoute(),current='',picked=new Set(),visitDate='',undo='',noticeTimer,month=nowMonth(),periodEnd=today(),adminGroup='';
+const app=document.querySelector('#app'),dialog=document.querySelector('#dialog');
+function go(r){history.pushState({from:route},'','#'+r);route=r;render();window.scrollTo(0,0)}
+window.onpopstate=()=>{route=readRoute();render()};
+function notice(msg,canUndo=false){clearTimeout(noticeTimer);document.querySelector('#notice').innerHTML=esc(msg)+(canUndo?' <button class="soft" data-do="undo">Fortryd</button>':'');noticeTimer=setTimeout(()=>{document.querySelector('#notice').replaceChildren();undo=''},9000)}
+function modal(title,body){dialog.innerHTML='<div class="sectionhead"><h2>'+esc(title)+'</h2><button class="soft" data-do="close">Luk</button></div>'+body;if(!dialog.open)dialog.showModal()}
+function scoring(m){const sizes=db.sizes[m]||{},seen=new Set(),points={};for(const v of [...db.visits].sort((a,b)=>a.at.localeCompare(b.at))){const d=day(v.at);if(!d.startsWith(m))continue;for(const {p,g} of v.members){if(seen.has(p+d))continue;seen.add(p+d);points[g]=(points[g]||0)+1}}
+ let prev,rank;return db.groups.filter(g=>sizes[g.id]>0).map(g=>({g,n:points[g.id]||0,size:sizes[g.id]})).sort((a,b)=>b.n*a.size-a.n*b.size).map((r,i)=>{if(!prev||r.n*prev.size!==prev.n*r.size)rank=i+1;prev=r;return {...r,rank,score:(r.n/r.size).toLocaleString('da-DK',{maximumFractionDigits:2})}})}
+function rows(list,edit=false){return list.map(v=>{const gs=[...new Set(v.members.map(x=>x.g))].map(group);return '<div class="entry">'+badge(gs[0])+'<div><strong>'+gs.map(g=>esc(g.name)).join(' · ')+'</strong><small>'+v.members.length+' '+(v.members.length===1?'beboer':'beboere')+'</small></div><time>'+fmt(v.at,{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})+'</time>'+(edit?'<button class="soft" data-do="correct" data-id="'+v.id+'">Ret</button>':'')+'</div>'}).join('')||'<p class="empty">Ingen besøg i perioden.</p>'}
+const ordered=()=>[...db.visits].sort((a,b)=>b.at.localeCompare(a.at));
+let incomingId='',publicChoice='',manual=false;
+const waitingPhoto=()=>db.pending.find(item=>item.id===incomingId);
+function cameraPicture(scene,scenario){
+ const subject=scenario==='passerby'?portrait(portraitStyles[2],200,1,false):undefined;
+ const svg=demoArt(scene,subject).replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" width="420" height="310" ');
+ return 'data:image/svg+xml;base64,'+btoa(svg);
+}
+function simulatePassage(scenario){
+ const scene=illustrations[Math.floor(Math.random()*illustrations.length)];
+ const photo=cameraPicture(scene,scenario);
+ const at=new Date().toISOString();
+ const count=scenario==='double'?2:1;
+ for(let i=0;i<count;i++)db.pending.push({id:guid(),at,photo});
+ if(save())notice(count===2?'To billeder fra samme passage er modtaget.':'Et billede fra stien er modtaget.');
+}
+function queueView(){
+ return '<div class="pagehead"><h1>Billeder til registrering</h1><p>Når nogen passerer sensoren på stien, sender kameraet et billede hertil. Åbn billedet for at registrere deltagere eller afvise det.</p></div><div class="sensor-tools"><label>Sensor-demo<select id="scenario"><option value="group">En gruppe på tur</option><option value="double">To billeder af samme gruppe</option><option value="passerby">En forbipasserende</option></select></label><button class="soft" data-do="simulate">'+icon('camera')+' Simulér passage</button></div>'+
+ (db.pending.length?'<div class="queue">'+db.pending.map(item=>'<button class="box queue-item" data-do="review" data-id="'+item.id+'"><img src="'+item.photo+'" alt="Billede fra kameraet på sansestien"><strong>'+fmt(item.at,{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})+'</strong>'+(item.demo?'<small>Demobillede</small>':'')+'<span>Gennemse billede '+icon('arrow')+'</span></button>').join('')+'</div>':'<div class="box panel"><h2>Ingen billeder i kø</h2><p>Nye billeder fra stikameraet vises her.</p></div>')+
+ '<div class="actions"><button class="soft" data-do="manual">Registrer uden billede</button></div><section class="block"><div class="sectionhead"><h2>Seneste besøg</h2><button class="link" data-do="history">Se alle besøg '+icon('arrow')+'</button></div><div class="box">'+rows(ordered().slice(0,3))+'</div></section>'
+}
+function staffView(){
+ const item=waitingPhoto();
+ if(!item&&!manual)return queueView();
+ return '<button class="link" data-do="cancel">Tilbage til billedkøen</button><div class="pagehead"><h1>Hvem var med på turen?</h1></div><div class="review-layout">'+
+ (item?'<aside class="box panel review-photo"><img class="group-preview" src="'+item.photo+'" alt="Gruppebilledet, som deltagerne vælges ud fra"><p>'+fmt(item.at,{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})+'</p><button class="soft" data-do="decline">Afvis billede</button></aside>':'')+'<div>'+register()+'</div></div>'
+}
+function publicationChoice(){
+ return '<fieldset class="publish"><legend>Må billedet vises på infoskærmene?</legend>'+[['no','Nej, kun til registrering'],['yes','Ja, vis på begge infoskærme']].map(([value,label])=>'<label><input type="radio" name="publish" value="'+value+'" '+(publicChoice===value?'checked':'')+'> '+label+'</label>').join('')+'</fieldset>'
+}
+
+function register(){const g=group(current);return '<section class="block"><div class="sectionhead"><div><h2>Vælg bogruppe</h2><p>Vælg den bogruppe, der har været på tur.</p></div></div><div class="cards">'+active().map(g=>'<button class="card '+(current===g.id?'on':'')+'" data-do="group" data-id="'+g.id+'" aria-pressed="'+(current===g.id)+'">'+badge(g)+'<strong>'+esc(g.name)+'</strong><small>'+residents(g).length+' beboere</small><span class="arr">'+icon('arrow')+'</span></button>').join('')+'</div></section>'+(g?'<section class="box panel" id="participants"><div class="sectionhead"><h2>Vælg beboere</h2><button class="soft" data-do="all">Vælg alle</button></div><div class="people">'+residents(g).map(p=>'<button class="person" data-do="pick" data-id="'+p.id+'" aria-pressed="'+picked.has(p.id)+'"><span>'+ (picked.has(p.id)?'✓':esc(p.name[0]))+'</span>'+esc(p.name)+'</button>').join('')+'</div><label class="date-field">Besøgsdato <input type="date" id="visitdate" value="'+(visitDate||today())+'" max="'+today()+'"></label>'+(waitingPhoto()?publicationChoice():'')+'<div class="actions"><button class="primary" data-do="submit" '+(!picked.size||(waitingPhoto()&&!publicChoice)?'disabled':'')+'>Registrer besøg ('+picked.size+')</button><button class="plain" data-do="cancel">Annuller</button></div></section>':'')}
+function evaluation(){
+ const start=new Date(periodEnd+'T12:00Z');start.setUTCDate(start.getUTCDate()-27);
+ const visits=db.visits.filter(v=>day(v.at)>=day(start)&&day(v.at)<=periodEnd),participants=new Set(visits.flatMap(v=>v.members.map(x=>x.p))),people=active().flatMap(residents);
+ return '<div class="pagehead"><h1>Evaluering</h1><p>Følg deltagelsen på sansestien.</p></div><div class="sectionhead"><h2>Fire ugers deltagelse</h2><label>Slutdato <input id="period" type="date" value="'+periodEnd+'" max="'+today()+'"></label></div><div class="stats">'+[[visits.length,'registrerede ture'],[visits.reduce((a,v)=>a+v.members.length,0),'beboerbesøg'],[(people.length?Math.round(100*people.filter(p=>participants.has(p.id)).length/people.length):0)+' %','af aktive beboere på tur']].map(([n,s])=>'<div class="box"><b>'+n+'</b>'+s+'</div>').join('')+'</div><div class="block sectionhead"><h2>Månedens konkurrence</h2><input aria-label="Konkurrencemåned" id="month" type="month" max="'+nowMonth()+'" value="'+month+'"></div><div class="box">'+(scoring(month).map(r=>'<div class="entry">'+badge(r.g)+'<div><strong>'+r.rank+'. '+esc(r.g.name)+'</strong><small>'+r.n+' point / '+r.size+' beboere</small></div><b class="right">'+r.score+'</b></div>').join('')||'<p class="empty">Ingen konkurrence i denne måned.</p>')+'</div><div class="block sectionhead"><h2>Besøg i måleperioden</h2><button class="soft" data-do="export">Eksportér CSV</button></div><div class="box">'+rows(visits.sort((a,b)=>b.at.localeCompare(a.at)))+'</div>'}
+function admin(){let g=group(adminGroup)||active()[0]||db.groups[0];adminGroup=g.id;return '<div class="pagehead"><h1>Administration</h1><p>Administrer forsøgets fiktive data på denne enhed.</p></div><div class="box panel"><div class="sectionhead"><h2>Bogrupper og beboere</h2><button class="soft" data-do="newgroup">Tilføj bogruppe</button></div><select id="admingroup" aria-label="Bogruppe">'+db.groups.map(o=>'<option value="'+o.id+'" '+(o===g?'selected':'')+'>'+esc(o.name)+(o.active?'':' (inaktiv)')+'</option>').join('')+'</select><div class="actions"><button class="soft" data-do="newperson">Tilføj beboer</button><button class="soft" data-do="toggleGroup">'+(g.active?'Deaktivér':'Aktivér')+' bogruppe</button><button class="soft" data-do="size">Ret konkurrencestørrelse</button></div><details><summary>Beboere ('+residents(g).length+' aktive)</summary>'+g.people.map(p=>'<div class="entry">'+esc(p.name)+'<button class="soft right" data-do="toggle" data-id="'+p.id+'">'+(p.active?'Deaktivér':'Aktivér')+'</button></div>').join('')+'</details></div><div class="block sectionhead"><h2>Aktivitetsbilleder</h2></div><div class="box">'+(db.visits.filter(v=>v.photo).map(v=>'<div class="entry"><img class="thumb" src="'+v.photo+'" alt="Aktivitetsbillede"><span>'+(v.approved?'Godkendt':'Afventer godkendelse')+'</span><button class="soft right" data-do="approve" data-id="'+v.id+'">'+(v.approved?'Skjul':'Godkend')+'</button></div>').join('')||'<p class="empty">Ingen aktivitetsbilleder endnu.</p>')+'</div><div class="block sectionhead"><h2>Registrerede besøg</h2></div><div class="box">'+rows(ordered(),true)+'</div>'}
+const illustrations=[
+ {cast:[0,1],caption:'En hilsen fra blomsterengen',sky:'#f6ddb1',sun:'#fff0c8',far:'#aac19a',near:'#6d9975',
+  subject:'<g stroke="#356550" stroke-width="5" fill="none"><path d="M75 310q10-70-12-114m48 114q0-50 24-81m206 81q-4-48 18-99"/></g>'+[[62,194],[137,227],[359,210]].map(([x,y])=>'<g transform="translate('+x+' '+y+')">'+[0,60,120].map(a=>'<ellipse rx="8" ry="22" transform="rotate('+a+')" fill="#ffefdb"/>').join('')+'<circle r="7" fill="#db9957"/></g>').join('')+'<g transform="translate(202 142) rotate(-17)"><g class="flutter" fill="#c86538" stroke="#925033" stroke-width="2"><path d="M0 0C-57-79-81-26-42 6c-25-3-14 40 14 29Q-9 24 0 0ZM0 0c52-76 79-31 45 4 25-2 12 40-12 30Q10 25 0 0Z"/><g fill="#ffd482" stroke="none"><ellipse cx="-34" cy="-18" rx="13" ry="7" transform="rotate(22 -34 -18)"/><ellipse cx="33" cy="-18" rx="13" ry="7" transform="rotate(-22 33 -18)"/></g></g><path d="M0 16V-6m0 1-7-10m7 10 6-12" stroke="#503e35" stroke-width="3" fill="none"/></g>'},
+ {cast:[1,3],caption:'En pause ved søen',sky:'#cbe6e7',sun:'#ffecb4',far:'#93baad',near:'#659180',
+  subject:'<path d="M0 202q112-30 226-9t194-7v124H0Z" fill="#83b8bd"/><g class="drift" fill="none" stroke="#cae6df" stroke-width="3" stroke-linecap="round"><path d="M36 232q34 4 60 0m93-18q19 3 37 0m24 48q36 5 64 0m-183 14h28"/></g><g stroke="#476949" stroke-width="4" fill="none"><path d="M38 310q13-65 3-112m21 112q-3-74 11-126m-19 126q1-45-24-77"/></g><g fill="#825b38"><rect x="34" y="169" width="11" height="37" rx="6" transform="rotate(-6 40 199)"/><rect x="68" y="159" width="11" height="38" rx="6" transform="rotate(8 73 185)"/></g><g class="drift"><ellipse cx="264" cy="218" rx="26" ry="11" fill="#876c49"/><circle cx="282" cy="206" r="11" fill="#335e52"/><path d="m291 205 14 3-13 3" fill="#e1ae55"/><circle cx="285" cy="203" r="1.7" fill="#fff"/></g>'},
+ {cast:[3,2],caption:'Sammen på skovstien',sky:'#d9e3ce',sun:'#f6df9e',far:'#a1b291',near:'#769377',
+  subject:'<path d="M215 179q-88 38-41 55t-63 76h138q-67-35-32-66t-2-65" fill="#dfc699"/>'+[[52,45,1.1],[338,78,.82],[390,41,1.12],[114,109,.62]].map(([x,y,s])=>'<g transform="translate('+x+' '+y+') scale('+s+')"><path d="M0 155v47" stroke="#655d42" stroke-width="10"/><path d="m0 0-35 77 17-6-34 60 22-6-36 45q64-11 125 0l-30-47 18 7-31-59 15 7Z" fill="#416b57"/><path d="m0 22-4 139" stroke="#628770" stroke-width="3"/></g>').join('')+'<g class="drift" stroke="#566f5b" fill="none" stroke-width="3"><path d="M186 70q7-4 13 3 6-8 12-6m11 13q6-4 11 2 4-6 10-6"/></g>'},
+ {cast:[2,0],caption:'Blandt de røde valmuer',sky:'#f3d9c8',sun:'#fff0bc',far:'#bcc497',near:'#91a46d',
+  subject:'<path d="M0 255q106-65 231-20t189-8v83H0Z" fill="#81975e"/>'+[[63,150,1],[144,198,.73],[283,162,.95],[354,199,.76]].map(([x,y,s])=>'<g transform="translate('+x+' '+y+') scale('+s+')"><g class="sway"><path d="M0 0q-10 45 6 160m-7-88q23-19 23-38" fill="none" stroke="#4e7149" stroke-width="4"/><ellipse cx="23" cy="34" rx="5" ry="8" fill="#567f55"/><path d="M0 5C-47 3-50-42-21-26c2-29 28-29 31-5C36-50 56-15 24-2Q12 6 0 5Z" fill="#cd6651"/><path d="M-21-22Q-15-1 0 3q17-6 27-25" stroke="#a7493a" fill="none" stroke-width="2"/><ellipse cx="2" cy="1" rx="9" ry="5" fill="#594836"/></g></g>').join('')}
+];
+const portraitStyles=[
+ {skin:'#ab7253',hair:'#483b36',coat:'#be6147',collar:'#f4cc83',cut:'curls',glasses:true},
+ {skin:'#eac09a',hair:'#a46f4f',coat:'#427977',collar:'#ecdca7',cut:'bun'},
+ {skin:'#d19876',hair:'#443832',coat:'#626c91',collar:'#d3d9d4',cut:'cap'},
+ {skin:'#ebbd9d',hair:'#cacac0',coat:'#986348',collar:'#ecd69b',cut:'short',glasses:true}
+];
+function portrait(style,x,scale,waves){
+ const {skin,hair,coat,collar,cut,glasses}=style;
+ const hairstyle={
+  curls:'<path d="M-31-119q-10-17 1-27-1-13 13-14 7-14 21-7 11-7 20 4 17 1 17 15 11 13-4 30l-5-14q-12 5-18-4-10 8-20 1-3 13-18 12l-4 11Z"/>',
+  bun:'<circle cx="24" cy="-151" r="15"/><path d="M-32-115q-7-40 24-45 38-9 45 26l-4 18-7-10q-8-4-14-17-12 18-34 20l-5 14Z"/>',
+  cap:'<path d="M-32-118q-6-44 27-44 39-2 39 47l-8-7-4-18-42 6-7 22Z"/><path d="M-34-136q1-34 28-34 30 0 36 29l-62 11Z" fill="#d6a858"/><path d="M-32-135q31-13 67-10 18 2 17 9-30-2-75 7Z" fill="#a17740"/>',
+  short:'<path d="M-33-113q-9-24 2-36 11-17 29-11 20-9 33 12 8 15 2 30l-7-5-3-15q-16 8-29 1-8 9-19 9l-3 18Z"/>'
+ }[cut];
+ const wave=waves?'<g class="photo-wave"><path d="M32-62q20 16 32-19" fill="none" stroke="'+coat+'" stroke-width="23" stroke-linecap="round"/><path d="M62-81l-3-13q-1-5 2-5 3 0 5 7l-4-17q-1-5 3-5l5 16-2-18q1-5 4-2l3 18 1-15q1-5 4-3l1 20 3-6q4-6 6-3 2 3-4 16-6 14-15 14Z" fill="'+skin+'"/></g>':'';
+ return '<g transform="translate('+x+' 322) scale('+scale+')"><g class="photo-pose'+(waves?' waving':'')+'">'+
+ '<path d="M-58 7q-2-60 12-73 10-10 31-13l30-1q22 1 35 15 12 18 11 72Z" fill="'+coat+'"/>'+wave+
+ '<path d="M-14-90v17q13 16 28-1v-21Z" fill="'+skin+'"/><path d="m-17-79 14 12 16-12 9 5-13 17-11-8-10 7-15-16Z" fill="'+collar+'"/><path d="M-2-63v68m-32-52-4 52" stroke="#27382f" opacity=".25" fill="none" stroke-width="2"/>'+
+ '<g fill="'+skin+'"><ellipse cx="-30" cy="-117" rx="6" ry="9"/><ellipse cx="30" cy="-117" rx="6" ry="9"/><path d="M-31-127q-1-32 31-32 33 0 33 32-1 35-25 43-27 4-37-24Z"/></g><g fill="'+hair+'">'+hairstyle+'</g>'+
+ '<g fill="none" stroke="#493e35" stroke-width="2.8" stroke-linecap="round"><path d="M-19-120q4-4 8-1m18-1q4-4 8-1"/><path d="M-10-104q10 10 21-3"/></g>'+
+ (glasses?'<g fill="none" stroke="#3b534f" stroke-width="2"><rect x="-24" y="-128" width="19" height="13" rx="5"/><rect x="3" y="-129" width="19" height="13" rx="5"/><path d="M-5-124q4-3 8-1"/></g>':'')+'</g></g>'
+}
+function demoArt(scene,foreground=portrait(portraitStyles[scene.cast[0]],136,.91,false)+portrait(portraitStyles[scene.cast[1]],248,1.10,true)){
+ return '<svg viewBox="0 0 420 310" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="420" height="310" fill="'+scene.sky+'"/><circle cx="306" cy="70" r="32" fill="'+scene.sun+'"/><path d="M0 163q76-59 166-21t254-35v203H0Z" fill="'+scene.far+'"/><path d="M0 196q94-59 205-26t215-20v160H0Z" fill="'+scene.near+'"/>'+scene.subject+foreground+'</svg>'
+}
+let previousPictures=[],slideTimer;
+function drawPictures(items,limit){
+ const fresh=items.filter(item=>!previousPictures.includes(item.id));
+ const remaining=items.filter(item=>previousPictures.includes(item.id));
+ const chosen=[];
+ for(const pool of [fresh,remaining]){
+  while(pool.length && chosen.length<limit)chosen.push(pool.splice(Math.floor(Math.random()*pool.length),1)[0]);
+ }
+ return chosen;
+}
+function pictureFrames(limit){
+ const photos=db.visits.filter(v=>v.approved===true && v.photo).map(v=>({id:v.id,caption:fmt(v.at,{day:'numeric',month:'long'}),photo:v.photo}));
+ const pictures=drawPictures(photos,limit);
+ if(pictures.length<limit)pictures.push(...drawPictures(illustrations.map((scene,i)=>({id:'demo'+i,...scene})),limit-pictures.length));
+ previousPictures=pictures.map(item=>item.id);
+ return pictures.map(item=>'<figure class="trip-frame" aria-label="'+esc((item.photo?'Turbillede, ':'Demoillustration, ')+item.caption)+'"><div class="trip-art">'+(item.photo?'<img src="'+esc(item.photo)+'" alt="Godkendt billede fra en tur på sansestien">':demoArt(item))+'</div></figure>').join('')
+}
+function podiumCard(result,photos){
+ const {g,rank,n}=result;
+ const latest=photos.filter(v=>v.members.some(member=>member.g===g.id)).slice(0,3);
+ const images=latest.length
+  ?latest.map(v=>'<img src="'+esc(v.photo)+'" alt="Godkendt turbillede fra '+esc(g.name)+'">').join('')
+  :[0,1,2].map(offset=>demoArt(illustrations[(g.style+offset)%illustrations.length])).join('');
+ return '<article class="podium-place" data-rank="'+rank+'"><div class="place-info">'+badge(g)+'<b>'+rank+'.</b><strong>'+esc(g.name)+'</strong><span>'+n+' point</span></div><div class="place-pictures" aria-label="'+(latest.length?'Seneste godkendte turbilleder':'Demoillustrationer')+'">'+images+'</div></article>'
+}
+const hallBack='<button type="button" class="soft hall-back" data-do="hall-back"><span aria-hidden="true">←</span> Tilbage</button>';
+function display(){
+ const podium=scoring(nowMonth()).slice(0,3);
+ const photos=ordered().filter(v=>v.approved===true&&v.photo);
+ const cards=[podium[1],podium[0],podium[2]].filter(Boolean).map(r=>podiumCard(r,photos)).join('');
+ return '<main class="hall competition"><header>'+hallBack+'<p>Sansestien · '+monthName(nowMonth())+'</p><h1>Månedens konkurrence</h1></header><section class="photo-podium" aria-label="Månedens podie">'+cards+'</section><h2>Hver tur tæller!</h2></main>'
+}
+function gallery(){
+ return '<main class="hall gallery"><header>'+hallBack+'<p>Sansestien · Jonstrupvang</p><h1>Fra vores ture</h1></header><section class="trip-pictures" aria-label="Billeder fra sansestien">'+pictureFrames(2)+'</section></main>'
+}
+function render(){
+ document.title=(names[route]||names.register)+' · Sansestien';
+ clearInterval(slideTimer);
+ if(route==='display'||route==='display2'){
+  document.querySelector('#notice').replaceChildren();
+  app.innerHTML=route==='display'?display():gallery();
+  if(route==='display2'){
+   const panel=app.querySelector('.trip-pictures');
+   slideTimer=setInterval(()=>{if(!document.hidden)panel.innerHTML=pictureFrames(2)},15000);
+  }
+  return;
+ }
+ app.innerHTML='<div class="shell"><aside class="side"><div class="brand"><svg class="brandmark" viewBox="0 0 40 48" fill="none" aria-hidden="true"><path d="M7 43q21-8 11-14t8-15" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><path d="M23 18Q19 2 37 2q2 15-14 16ZM18 29Q3 30 2 15q15-1 16 14Z" fill="currentColor"/></svg><div><strong>Sansestien</strong><small>Jonstrupvang</small></div></div><nav aria-label="Hovedmenu">'+Object.entries(names).filter(([r])=>r!=='login').map(([r,n])=>'<a href="#'+r+'" data-route="'+r+'" '+(route===r?'class="active" aria-current="page"':'')+'>'+icon(r)+n+'</a>').join('')+'</nav><div class="profile"><span class="avatar">'+icon('user')+'</span><div>Medarbejder<small>'+(storage?'Lokal demo':'Demo uden lagring')+'</small></div></div></aside><div class="workspace"><header class="topbar"><span>'+icon(route in paths?route:'register')+'<b>'+names[route]+'</b></span><span>'+icon('date')+fmt(new Date(),{weekday:'long',day:'numeric',month:'long',year:'numeric'})+'</span></header><main class="main">'+(route==='evaluation'?evaluation():route==='admin'?admin():route==='login'?'<div class="pagehead"><h1>Demoadgang</h1><p>Afprøv prototypen med fiktive beboere.</p></div><button class="primary" data-route="register">Åbn registrering</button>':staffView())+'</main></div></div>'
+}
+function reset(){current='';picked.clear();visitDate='';incomingId='';manual=false;publicChoice=''}
+function addVisit(){
+ const item=waitingPhoto();
+ if(!picked.size||(!manual&&!item)||(item&&!publicChoice))return;
+ if(visitDate&&visitDate>today()){notice('Vælg i dag eller en tidligere dato.');return}
+ const members=active().flatMap(g=>residents(g).filter(p=>picked.has(p.id)).map(p=>({p:p.id,g:g.id})));
+ if(!members.length)return;
+ const at=item&&visitDate===day(item.at)?item.at:visitDate&&visitDate!==today()?visitDate+'T12:00:00.000Z':new Date().toISOString();
+ snapshot(day(at).slice(0,7));const id=guid();
+ db.visits.push({id,at,members,photo:item?.photo||'',approved:!!item&&publicChoice==='yes',source:item?{id:item.id,at:item.at}:null});
+ if(item)db.pending=db.pending.filter(p=>p.id!==item.id);
+ if(save()){reset();undo=id;notice('Tak for besøget! '+members.length+' '+(members.length===1?'beboer registreret.':'beboere registreret.'),true)}render();
+}
+function editForm(action,label,value='',type='text',id=''){
+ modal(label,'<form id="edit" data-action="'+action+'" data-id="'+id+'"><label>'+esc(label)+'<input autofocus required name="value" type="'+type+'" '+(type==='number'?'min="0" step="1"':type==='date'?'max="'+today()+'"':'maxlength="60"')+' value="'+esc(value)+'"></label><button class="primary">Gem</button></form>')
+}
+function csv(){
+ const start=new Date(periodEnd+'T12:00Z');start.setUTCDate(start.getUTCDate()-27);
+ const rows=[['Dato','Tid','Bogruppe','Beboer-ID'],...ordered().filter(v=>day(v.at)>=day(start)&&day(v.at)<=periodEnd).flatMap(v=>v.members.map(x=>[day(v.at),fmt(v.at,{hour:'2-digit',minute:'2-digit'}),group(x.g).name,x.p]))];
+ const contents=rows.map(row=>row.map(v=>'"'+String(v).replace(/^[=+@\-]/,"'$&").replaceAll('"','""')+'"').join(';')).join('\r\n');
+ const url=URL.createObjectURL(new Blob(['\uFEFF',contents],{type:'text/csv;charset=utf-8'})),a=document.createElement('a');a.href=url;a.download='sansestien-'+periodEnd+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),2000)
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('[data-do],[data-route]');if(!b)return;
+ if(b.dataset.do==='hall-back'){
+  if(history.state?.from)history.back();
+  else go('register');
+  return;
+ }
+ if(b.dataset.route){if(e.ctrlKey||e.metaKey)return;e.preventDefault();go(b.dataset.route);return}
+ const action=b.dataset.do,id=b.dataset.id,g=group(adminGroup);
+ switch(action){
+ case 'close':dialog.close();return;
+ case 'group':current=id;render();document.querySelector('#participants').scrollIntoView({block:'nearest'});return;
+ case 'pick':picked.has(id)?picked.delete(id):picked.add(id);render();document.querySelector('[data-do="pick"][data-id="'+id+'"]').focus({preventScroll:true});return;
+ case 'all':residents(group(current)).forEach(p=>picked.add(p.id));break;
+ case 'simulate':simulatePassage(document.querySelector('#scenario').value);break;
+ case 'decline':if(waitingPhoto())modal('Afvis billedet?', '<p>Billedet fjernes fra køen. Ingen deltagere eller point registreres. Andre billeder fra turen kan stadig behandles.</p><div class="actions"><button class="soft" data-do="close">Behold i køen</button><button class="primary" data-do="confirmDecline" data-id="'+incomingId+'">Afvis billede</button></div>');return;
+ case 'confirmDecline':{
+  if(waitingPhoto()&&incomingId===id){
+   db.pending=db.pending.filter(item=>item.id!==id);
+   if(save()){reset();notice('Billedet er afvist.')}
+  }
+  dialog.close();break;
+ }
+ case 'review':case 'manual':reset();manual=action==='manual';incomingId=manual?'':id;visitDate=waitingPhoto()?day(waitingPhoto().at):today();break;
+ case 'cancel':reset();break;
+ case 'submit':addVisit();return;
+ case 'undo':if(undo){const v=db.visits.find(v=>v.id===undo);if(v?.source)db.pending.push({...v.source,photo:v.photo});db.visits=db.visits.filter(v=>v.id!==undo);if(save()){undo='';notice('Registreringen er fortrudt.')}}break;
+ case 'history':modal('Alle besøg','<div class="box">'+rows(ordered())+'</div>');return;
+ case 'export':csv();return;
+ case 'newgroup':editForm(action,'Navn på ny bogruppe');return;
+ case 'newperson':editForm(action,'Beboerens visningsnavn');return;
+ case 'size':editForm(action,'Antal beboere i denne måneds konkurrence',db.sizes[nowMonth()][g.id]||0,'number');return;
+ case 'correct':editForm(action,'Ret besøgsdato',day(db.visits.find(v=>v.id===id).at),'date',id);return;
+ case 'toggleGroup':g.active=!g.active;reset();save();break;
+ case 'toggle':{const p=g.people.find(p=>p.id===id);p.active=!p.active;picked.delete(p.id);save();break}
+ case 'approve':{const v=db.visits.find(v=>v.id===id);v.approved=!v.approved;save();break}
+ }render();
+});
+document.addEventListener('submit',e=>{
+ if(e.target.id!=='edit')return;e.preventDefault();const f=e.target,value=new FormData(f).get('value').trim(),g=group(adminGroup);if(!value)return;
+ switch(f.dataset.action){
+ case 'newgroup':{const id=guid();db.groups.push({id,name:value,style:db.groups.length%4,people:[],active:true});adminGroup=id;break}
+ case 'newperson':g.people.push({id:guid(),name:value,active:true});break;
+ case 'size':db.sizes[nowMonth()][g.id]=Number(value);break;
+ case 'correct':{if(value>today())return;const v=db.visits.find(v=>v.id===f.dataset.id);db.audit.push({id:v.id,old:v.at,newDate:value,changed:new Date().toISOString()});v.at=value===today()?new Date().toISOString():value+'T12:00:00.000Z';snapshot(value.slice(0,7));break}
+ }if(save()){dialog.close();render()}
+});
+document.addEventListener('change',e=>{
+ const t=e.target,v=t.value;
+ if(t.name==='publish'){publicChoice=v;document.querySelector('[data-do=submit]').disabled=!picked.size;return}
+ if(t.id==='visitdate'){visitDate=v;return}
+ if(t.id==='month'&&v){month=v;render()}
+ if(t.id==='period'&&v&&v<=today()){periodEnd=v;render()}
+ if(t.id==='admingroup'){adminGroup=v;render()}
+});
+window.onstorage=e=>{if(e.key===key&&e.newValue){db=JSON.parse(e.newValue);db.pending??=[];if(incomingId&&!waitingPhoto())reset();render()}};
+let lastDay=today();setInterval(()=>{if(lastDay!==today()){lastDay=today();snapshot(nowMonth());save();render()}},30000);
+if(!db.sensorExamplesAdded){
+ const examples=[[0,'group',48],[2,'group',24],[2,'group',23.95],[1,'passerby',8]];
+ for(const [scene,scenario,minutesAgo] of examples){
+  db.pending.push({id:guid(),at:new Date(Date.now()-minutesAgo*60000).toISOString(),
+   photo:cameraPicture(illustrations[scene],scenario),demo:true});
+ }
+ db.sensorExamplesAdded=true;
+}
+for(const m of [nowMonth(),...db.visits.map(v=>day(v.at).slice(0,7))])snapshot(m);
+save();
+render();
+})();
+</script></body></html>
